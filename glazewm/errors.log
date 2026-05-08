@@ -1,0 +1,49 @@
+[2m2026-02-12T00:47:31.307649Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'zebar'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-18T09:52:12.291189Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'ms-settings'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-18T09:52:21.245700Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[24].commands: unrecognized subcommand
+ at line 308 column 15
+[2m2026-02-18T09:52:23.174140Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[24].commands: unrecognized subcommand
+ at line 308 column 15
+[2m2026-02-18T09:52:33.950556Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[24].commands: unrecognized subcommand
+ at line 308 column 15
+[2m2026-02-18T09:53:11.696612Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[24].commands: unrecognized subcommand
+ at line 308 column 15
+[2m2026-02-18T09:53:33.638669Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'ms-settings'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-18T09:53:46.069249Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'start ms-settings'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-18T09:54:13.159929Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'start ms-settings:'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-18T10:19:34.875717Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[26].commands: unrecognized subcommand
+ at line 312 column 15
+[2m2026-02-18T10:19:45.075660Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[26].commands: unrecognized subcommand
+ at line 312 column 15
+[2m2026-02-18T10:22:36.611744Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[26].commands: unrecognized subcommand
+ at line 312 column 15
+[2m2026-02-18T10:24:11.828986Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[26].commands: unrecognized subcommand
+ at line 312 column 15
+[2m2026-02-18T10:40:03.546814Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'nvim C:\Users\SepS\.glzr\'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-18T10:40:22.956129Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[26].commands: unrecognized subcommand
+ at line 317 column 15
+[2m2026-02-18T10:54:33.560078Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected ',' or ']' at line 317 column 58, while parsing a flow sequence at line 317 column 15
+[2m2026-03-11T14:50:56.753577Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[15].commands: unrecognized subcommand
+ at line 276 column 15
+[2m2026-03-11T14:51:49.867074Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m keybindings[15].commands: unrecognized subcommand
+ at line 276 column 15
+[2m2026-03-11T15:14:35.847315Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.border.enabled: invalid type: unit value, expected a boolean at line 63 column 15
+[2m2026-03-11T15:14:41.583360Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.border.enabled: invalid type: unit value, expected a boolean at line 63 column 15
+[2m2026-03-11T15:14:43.071249Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.border.enabled: invalid type: unit value, expected a boolean at line 63 column 15
+[2m2026-03-13T17:53:39.958383Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected ',' or ']' at line 7 column 3, while parsing a flow sequence at line 5 column 21
+[2m2026-03-13T17:53:49.837462Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected ',' or ']' at line 7 column 5, while parsing a flow sequence at line 5 column 21
+[2m2026-03-13T18:32:46.065114Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2026-03-17T10:29:24.327564Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m window_effects.focused_window.corner_style.style: unknown variant `squared`, expected one of `default`, `square`, `rounded`, `small_rounded` at line 83 column 14
+[2m2026-05-07T14:28:01.070370Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.

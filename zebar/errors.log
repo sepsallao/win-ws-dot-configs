@@ -1,0 +1,35 @@
+[2m2026-02-18T11:13:38.727281Z[0m [31mERROR[0m [2mzebar[0m[2m:[0m Failed to parse JSON from file: C:\Users\SepS\.glzr/zebar\settings.json
+
+Caused by:
+    missing field `startupConfigs` at line 98 column 1
+[2m2026-02-18T11:13:50.938594Z[0m [31mERROR[0m [2mzebar[0m[2m:[0m Failed to parse JSON from file: C:\Users\SepS\.glzr/zebar\settings.json
+
+Caused by:
+    missing field `startupConfigs` at line 98 column 1
+[2m2026-02-18T11:19:01.416697Z[0m [31mERROR[0m [2mzebar::sys_tray[0m[2m:[0m Error handling menu event: No widget pack found for 'glzr-io.starter'.
+[2m2026-03-04T11:38:01.402897Z[0m [31mERROR[0m [2mzebar[0m[2m:[0m Failed to query for app bar position.
+[2m2026-03-10T15:04:03.635547Z[0m [31mERROR[0m [2mzebar[0m[2m:[0m Failed to parse JSON from file: C:\Users\SepS\.glzr/zebar\settings.json
+
+Caused by:
+    invalid type: string "attaquer-buildless\\top-bar.zebar.json", expected struct StartupConfig at line 4 column 44
+[2m2026-03-10T15:04:25.164925Z[0m [31mERROR[0m [2mzebar[0m[2m:[0m Failed to parse JSON from file: C:\Users\SepS\.glzr/zebar\settings.json
+
+Caused by:
+    invalid type: string "attaquer-buildless\\top-bar.zebar.json", expected struct StartupConfig at line 4 column 44
+[2m2026-03-10T15:09:49.918441Z[0m [31mERROR[0m [2mzebar::widget_factory[0m[2m:[0m Failed to start widget on startup: No widget pack found for 'iattaquer.attaquer'.
+[2m2026-04-16T04:52:31.170534Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.171451Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.171790Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.172053Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.175366Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.176033Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.176499Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.176761Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.179042Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.183380Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.183850Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.184227Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.186615Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.187242Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.187712Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
+[2m2026-04-16T04:52:31.188148Z[0m [31mERROR[0m [2msystray_util::tray_spy[0m[2m:[0m Failed to get cursor position.
